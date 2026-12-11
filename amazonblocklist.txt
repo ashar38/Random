@@ -1,0 +1,21 @@
+||softwareupdates.amazon.com^
+||updates.amazon.com^
+||updates-ota.amazon.com^
+||ota-device-prod.amazon.com^
+||ota-us.amazon.com^
+||ota-eu.amazon.com^
+||ota-cache.amazon.com^
+||ota.s3.amazonaws.com^
+||fireos-tv-update.amazon.com^
+||firetv-update.amazon.com^
+||firetv-updates.amazon.com^
+! Amazon OTA Delivery CDNs
+||prod.ota-cloudfront.net^
+||d1s31zyz7dcc2d.cloudfront.net^
+||d1s31zyz9t6x7f.cloudfront.net^
+||d1s31zyz9v6f4k.cloudfront.net^
+||d2s29vt30w8wud.cloudfront.net^
+||d1v5ir2lpwr8os.cloudfront.net^
+||d1xfray82862hr.cloudfront.net^
+||amzdigitaldownloads.edgesuite.net^
+||amzdigital-a.akamaihd.net^
